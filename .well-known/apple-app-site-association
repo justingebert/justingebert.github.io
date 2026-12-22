@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3P8B42AXJ8.app.bierball-elo"],
+        "components": [{ "/": "/join/*", "comment": "Group invite links" }]
+      }
+    ]
+  }
+}
